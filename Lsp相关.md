@@ -26,3 +26,6 @@
 快捷键: `<leader>lo` <br>
 ![](./images/lsp_outline.jpg)
 
+
+#### 代码注释
+快捷键: `<shift>?`
