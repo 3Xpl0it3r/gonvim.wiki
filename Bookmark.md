@@ -24,3 +24,7 @@
 描述: 重命名一个bookmark
 快捷键: `r`
 ![](https://github.com/3Xpl0it3r/gonvim/blob/master/images/bookmark_rename.jpg)
+
+#### 清理所有创建的Bookmark
+描述：删除所有已经创建的bookmark
+快捷键: `<leader>mc`
